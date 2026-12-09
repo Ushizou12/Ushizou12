@@ -75,4 +75,10 @@ achievements — GitHub Trophies
 
 contribution snake — Consistência
 
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/Ushizou12/Ushizou12/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub Contribution Snake"/>
+
+</div>
+
 connect — Vamos nos conectar?
