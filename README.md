@@ -41,7 +41,7 @@ Ainda não tenho experiência profissional em desenvolvimento, mas venho transfo
 
 Meu objetivo é conquistar minha primeira oportunidade na área, contribuir com projetos reais e continuar evoluindo como desenvolvedor.
 
-tech stack — Tecnologias
+## `tech stack` — Tecnologias
 Tecnologia	Conhecimento
 Java	Estudos e desenvolvimento de projetos
 Spring Boot	Desenvolvimento de APIs REST
@@ -53,7 +53,7 @@ Linux	Contato com o ambiente e ferramentas
 Docker	Conhecimento introdutório, adquirido em oficina de 4 horas
 
 
-projects — Projetos em destaque
+## `projects` — Projetos em destaque
 Yurei-run
 Projeto de jogo desenvolvido com Godot e integrado a uma API construída com Spring Boot.
 
@@ -67,13 +67,13 @@ Desenvolvido como projeto acadêmico, explorando organização de código, orien
 
 Repositório: Ushizou12/Agenda-Medicinal
 
-github stats — Atividade
+## `github stats` — Atividade
 
-activity graph — Contribuições
+## `activity graph` — Contribuições
 
-achievements — GitHub Trophies
+## `achievements` — GitHub Trophies
 
-contribution snake — Consistência
+## `contribution snake` — Consistência
 
 <div align="center">
 
@@ -81,4 +81,4 @@ contribution snake — Consistência
 
 </div>
 
-connect — Vamos nos conectar?
+## `connect` — Vamos nos conectar?
