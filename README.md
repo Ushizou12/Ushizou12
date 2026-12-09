@@ -22,8 +22,10 @@
 ## `whoami` — Sobre mim
 
 ```java
-public class Nicolas {
+package perfil;
 
+public class Nicolas {
+public static void main(String[] args){
     String nome = "Nicolas Paulo Portulan de Araujo";
     String area = "Análise e Desenvolvimento de Sistemas";
     String instituicao = "IFRS - Campus Osório";
@@ -37,6 +39,7 @@ public class Nicolas {
     };
 
     String status = "Aprendendo, desenvolvendo e evoluindo.";
+}
 }
 ```
 
