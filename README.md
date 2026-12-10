@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,100:8B0000&height=190&section=header&text=Nicolas%20Paulo&fontSize=42&fontColor=ffffff&fontAlignY=35&desc=Desenvolvimento%20%7C%20Tecnologia%20%7C%20Evolu%C3%A7%C3%A3o&descSize=15&descAlignY=58" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,100:8B0000&height=190&section=header&text=Nicolas%20Paulo%20Portulan%20de%20Araujo&fontSize=42&fontColor=ffffff&fontAlignY=35&desc=Desenvolvimento%20%7C%20Tecnologia%20%7C%20Evolu%C3%A7%C3%A3o&descSize=15&descAlignY=58" width="100%"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=1000&color=FF3B3B&center=true&vCenter=true&width=650&lines=Estudante+de+ADS;Construindo+projetos+e+evoluindo+no+c%C3%B3digo;Em+busca+da+primeira+oportunidade+na+TI" alt="Typing SVG"/>
 
